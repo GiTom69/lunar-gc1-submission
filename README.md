@@ -28,7 +28,14 @@ All models are trained purely with masked pooled dB MSE (with auxiliary regime/v
 
 ## Pretrained submission weights
 
-The six shipped EMA checkpoints total `628.76 MiB` (`582.86 MiB` zipped; four `ConvNeXt-Tiny-PT` files are `133.47–134.05 MiB` each, exceeding GitHub's `100 MiB` per-file Git limit). Download the weights archive from this repository's **GitHub Releases** and extract it into `weights/` so each `weights.pt` sits next to its tracked `checkpoint.json`:
+The six shipped EMA checkpoints total `628.76 MiB` (`582.86 MiB` zipped; four `ConvNeXt-Tiny-PT` files are `133.47–134.05 MiB` each, exceeding GitHub's `100 MiB` per-file Git limit). Download the weights archive from the [`v1.0` GitHub Release](https://github.com/GiTom69/lunar-gc1-submission/releases/tag/v1.0) and extract it from the repository root so each `weights.pt` sits next to its tracked `checkpoint.json`:
+
+```bash
+curl -LO https://github.com/GiTom69/lunar-gc1-submission/releases/download/v1.0/lunar-gc1-weights-v1.0.zip
+unzip lunar-gc1-weights-v1.0.zip
+```
+
+Expected layout after extraction:
 
 ```text
 weights/
