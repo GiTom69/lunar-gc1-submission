@@ -1,0 +1,8 @@
+{
+ "file": "weights.pt",
+ "sha256": "9cdf596b5974d1fd8888f2bd082642a31979db7ea9d4497c6259d70423f6e30a",
+ "size_bytes": 140565013,
+ "source": "runs/x1-cnx-tiny-pt-v2-s43/band58",
+ "source_sha256": "a4828748d2f979b8d9d8b10bb83ac49a98ba1268f461a2a2918c5f171d1957a8",
+ "step": 18000
+}

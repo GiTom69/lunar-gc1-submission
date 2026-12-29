@@ -1,0 +1,9 @@
+{
+  "version": "1.1",
+  "split": "test",
+  "samples": 4950,
+  "complete": true,
+  "options": {},
+  "command": "/workspace/lunar-followup-tonight-gpu-campaign/code/external/lunar-radiomap-challenge/final_submission/run_submission.py --split test --data-root /workspace/lunar-followup-tonight-gpu-campaign/code/data --predictor code/predictor.py --out /workspace/test_run_20261216/outputs/test --overwrite",
+  "finished": "2026-12-16 17:52"
+}

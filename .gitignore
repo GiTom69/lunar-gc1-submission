@@ -1,0 +1,27 @@
+# Model weights (distributed via GitHub Releases; checkpoint.json manifests stay tracked)
+*.pt
+*.pth
+*.ckpt
+
+# Challenge data, predictions, and training runs
+data/
+runs/
+outputs/*/predictions/
+*.npy
+*.npz
+*.h5
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.pytest_tmp/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

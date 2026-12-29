@@ -1,0 +1,8 @@
+{
+ "file": "weights.pt",
+ "sha256": "9917b7290c0470c7bfb13bfbbb255b9e7622079261c1aeb1210385a7da4db963",
+ "size_bytes": 49129843,
+ "source": "runs/x1-band58-v3-s43/band415",
+ "source_sha256": "4d239d0a657a5ffd1471ebe43177ce7edf25178949c864b7e5bd86c9a7ed077f",
+ "step": 18000
+}

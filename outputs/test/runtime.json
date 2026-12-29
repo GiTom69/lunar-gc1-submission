@@ -1,0 +1,15 @@
+{
+  "seconds_per_map": 0.1914959457436792,
+  "median_seconds_per_map": 0.21524327993392944,
+  "max_seconds_per_map": 0.5638307399349287,
+  "maps_timed": 9890,
+  "within_500ms_limit": true,
+  "machine": {
+    "python": "3.12.3",
+    "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "device": "cuda",
+    "torch": "2.15.0+cu132",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti"
+  }
+}

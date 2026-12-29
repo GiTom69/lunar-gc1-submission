@@ -1,0 +1,55 @@
+{
+ "members_415": [
+  "x1-band58-v3-s42",
+  "x1-band58-v3-s43",
+  "x1-cnx-tiny-pt-v2-s42",
+  "x1-cnx-tiny-pt-v2-s43"
+ ],
+ "members_58": [
+  "x1-cnx-tiny-pt-v2-s42",
+  "x1-cnx-tiny-pt-v2-s43"
+ ],
+ "weights_415": [
+  0.2,
+  0.2,
+  0.3,
+  0.3
+ ],
+ "weights_58": [
+  0.5,
+  0.5
+ ],
+ "tta": "4x",
+ "weights": [
+  {
+   "band_dir": "weights/x1-band58-v3-s42/band415",
+   "sha256": "69a9f6affdfd7993f44e93f38c7996f30fb036fcfb111f4eecbc079cb9a9c1cf",
+   "source_sha256": "819253b90d5daea052dc7eaf7da00c5ed9e5191aed291dda9d395fc5fb912663"
+  },
+  {
+   "band_dir": "weights/x1-band58-v3-s43/band415",
+   "sha256": "9917b7290c0470c7bfb13bfbbb255b9e7622079261c1aeb1210385a7da4db963",
+   "source_sha256": "4d239d0a657a5ffd1471ebe43177ce7edf25178949c864b7e5bd86c9a7ed077f"
+  },
+  {
+   "band_dir": "weights/x1-cnx-tiny-pt-v2-s42/band415",
+   "sha256": "d2ba5cfbb804185f60d0493978d581e59e0567f5bebc625971d3f645b12d04f5",
+   "source_sha256": "9f6e7851075e66a573550c7a64ddba3d35e9986e8c61398b5f59df273c232154"
+  },
+  {
+   "band_dir": "weights/x1-cnx-tiny-pt-v2-s43/band415",
+   "sha256": "ad339cb66302749c54a5ef731b27880f65e98678195872cefa4fe89bfb377ab0",
+   "source_sha256": "36818b47e67110dd6dfcc7e525f58bf707f0aada15ac2745cc75a3f678b65e93"
+  },
+  {
+   "band_dir": "weights/x1-cnx-tiny-pt-v2-s42/band58",
+   "sha256": "52bffecd3d125c43809a58fdd737c51b81f33a4f889795ef483d8d6dc4480a1f",
+   "source_sha256": "a6330c8ad5998f4f2e8aac70dbc1efab63cfea9396ee3d755ba96a622d23f4a6"
+  },
+  {
+   "band_dir": "weights/x1-cnx-tiny-pt-v2-s43/band58",
+   "sha256": "9cdf596b5974d1fd8888f2bd082642a31979db7ea9d4497c6259d70423f6e30a",
+   "source_sha256": "a4828748d2f979b8d9d8b10bb83ac49a98ba1268f461a2a2918c5f171d1957a8"
+  }
+ ]
+}

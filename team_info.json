@@ -1,0 +1,22 @@
+{
+  "team_name": "GiTom69",
+  "kaggle_team_name": "GiTom69",
+  "contact": {
+    "name": "GiTom69"
+  },
+  "members": [
+    {
+      "name": "GiTom69",
+      "affiliation": "Independent",
+      "role": "student"
+    }
+  ],
+  "method_name": "4-model 415 MHz + 2-model 5.8 GHz simulator-physics cascade ensemble (Sep64-Polar + Pretrained ConvNeXt-Tiny, exact TX z, 4x D4 TTA)",
+  "models": "two models (one per band)",
+  "uses_tx_heights": true,
+  "final_model_trained_on": "train+val",
+  "training_hardware": "1x NVIDIA GeForce RTX 5070 Ti (16 GB)",
+  "training_time_hours": 34.5,
+  "inference_hardware": "1x NVIDIA GeForce RTX 5070 Ti (16 GB)",
+  "willing_to_submit_2page_paper_if_top5": true
+}
